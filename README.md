@@ -31,6 +31,5 @@ Final-year CS &amp; AI student | Aspiring Full Stack Developer | Java, React &am
 - MERN Stack Development
 - Data Structures and Algorithms using Java
 - Backend Development
-- 
 
 *Always learning and building new things.*
